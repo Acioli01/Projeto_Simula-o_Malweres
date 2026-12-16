@@ -1,0 +1,3 @@
+Eventos fictícios registrados: 5
+Verificação de registro: OK
+Nenhum teclado monitorado; nenhum e-mail enviado.

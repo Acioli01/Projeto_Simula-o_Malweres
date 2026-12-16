@@ -1,0 +1,6 @@
+EVENTOS SINTETICOS
+[A]
+[B]
+[ESPACO]
+[C]
+[ENTER]

@@ -1,0 +1,4 @@
+Mensagem original: Dados ficticios para estudo da DIO.
+Mensagem cifrada (token gerado nesta execução): gAAAAABrIrnj-1oq4srBExe9TvsN49N6hSp9cq90l1majulEp81YxidLhtjQXC22G8WNE_kkAhMd-F1kxHDGMAucdOB2sBZBRAhGJePaQ6whuNpQDCidM6ze1rkt9LPm3pGSX1NcrgQp
+Mensagem recuperada: Dados ficticios para estudo da DIO.
+Teste de integridade: OK

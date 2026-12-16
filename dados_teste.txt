@@ -1,0 +1,2 @@
+Dados ficticios para estudo da DIO.
+Este arquivo e apenas ilustrativo e nao e alterado pelo script.

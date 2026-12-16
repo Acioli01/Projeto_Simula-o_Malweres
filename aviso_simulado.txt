@@ -1,0 +1,3 @@
+[SIMULAÇÃO EDUCACIONAL — NÃO É UMA AMEAÇA REAL]
+Em um incidente real, um ransomware poderia apresentar uma mensagem exigindo pagamento após bloquear dados.
+Neste projeto nenhum arquivo foi bloqueado, nenhuma cobrança foi realizada e a mensagem de teste foi recuperada em memória.
